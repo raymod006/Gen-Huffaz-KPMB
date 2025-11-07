@@ -1,0 +1,16 @@
+{
+  "name": "al-quran-tracker",
+  "version": "1.0.0",
+  "description": "Desktop app for tracking student Quran memorization - Gen-Huffaz KPM Beranang",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "devDependencies": {
+    "electron": "^22.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.4.0"
+  }
+}
